@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "BetterExport",
+  "version": "1.3.1",
+  "description": "Save your BetterHelp sessions, attachments and worksheets as one ZIP file. Unofficial.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "BetterExport: save your sessions",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
