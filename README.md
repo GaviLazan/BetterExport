@@ -49,11 +49,16 @@ It has no server of its own and collects nothing. It only connects to BetterHelp
 - Worksheets marked **New** are saved blank, since you haven't filled them in.
 - BetterHelp can change its site at any time, which may break this.
 - If you click on the extension and a `!` appears on the button, that means you're not on `www.betterhelp.com`.
-- To update, download the new version, replace the folder's contents, right click on the extension's icon, "manage extension", and then on the reload icon on the top right corner (across from the "BetterExport" title and icon).
 
 ## Version and updates
 
-Right-click the BetterExport icon to see your version number, check for a newer one, or open this GitHub page.
+To check if there are updates, right-click the BetterExport icon to see your version number, then compare to the latest release version on this GitHub page.
+
+#To update:
+1.  Download the new version
+2.  Unzip the file and replace the existing folder's contents
+3.  In Chrome right click on the extension's icon → "manage extension"
+4.  Click on the ⟳ reload icon on the top right corner (across from the "BetterExport" title and icon).
 
 ## Please note
 
