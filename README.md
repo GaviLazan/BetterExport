@@ -12,6 +12,12 @@ I created this tool after realizing that there was no good way to preserve the e
 - `snapshots.html`: your Wellness Snapshot history.
 - `files/`: the attachments and worksheets.
 
+## Browser support
+
+- **Chrome** on a computer: supported.
+- **Edge, Brave and other Chromium browsers:** should work, but haven't been tested. Use their own extensions page (for example `edge://extensions`).
+- **Firefox, Safari and phones:** not supported.
+
 ## Install (Chrome, on a computer)
 
 1. On this GitHub page, click **Code → Download ZIP**, or download the latest version from the releases page.
@@ -45,8 +51,12 @@ It has no server of its own and collects nothing. It only connects to BetterHelp
 - If you click on the extension and a `!` appears on the button, that means you're not on `www.betterhelp.com`.
 - To update, download the new version, replace the folder's contents, right click on the extension's icon, "manage extension", and then on the reload icon on the top right corner (across from the "BetterExport" title and icon).
 
+## Version and updates
+
+Right-click the BetterExport icon to see your version number, check for a newer one, or open this GitHub page.
+
 ## Please note
 
-**Use of BetterExport is at your own risk and are responsible for how you use it.** It comes with no warranty. Check that your export is complete before relying on it, and make sure your use follows BetterHelp's terms.
+**Use of BetterExport is at your own risk and you are responsible for how you use it.** It comes with no warranty. Check that your export is complete before relying on it, and make sure your use follows BetterHelp's terms.
 
 Your export contains very private information and is **not encrypted**. Store it somewhere safe and think twice before sharing it. Never attach it, or screenshots of it, to a GitHub issue.
