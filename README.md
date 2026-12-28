@@ -54,7 +54,7 @@ It has no server of its own and collects nothing. It only connects to BetterHelp
 
 To check if there are updates, right-click the BetterExport icon to see your version number, then compare to the latest release version on this GitHub page.
 
-#To update:
+### To update:
 1.  Download the new version
 2.  Unzip the file and replace the existing folder's contents
 3.  In Chrome right click on the extension's icon → "manage extension"
