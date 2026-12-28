@@ -20,7 +20,7 @@ I created this tool after realizing that there was no good way to preserve the e
 
 ## Install (Chrome, on a computer)
 
-1. On this GitHub page, click **Code → Download ZIP**, or download the latest version from the releases page.
+1. On this GitHub page, click **Code → Download ZIP**, or [download the latest version from the releases page](https://github.com/GaviLazan/BetterExport/releases/latest).
 2. Unzip it somewhere you'll keep it. Deleting or moving the folder breaks the extension.
 3. In Chrome, go to `chrome://extensions`.
 4. Turn on **Developer mode** (top right).
